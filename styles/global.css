@@ -19,10 +19,38 @@
     /* Textos */
     --text-color-primary: #f1f5f9;
     --text-color-secondary: #cbd5e1;
+
+    /*Fontes */
+    --font-family: 'Archivo', sans-serif;
+    --h1: 800 24px/135% var(--font-family);
+    --h2: 800 16px/140% var(--font-family);
+    --h3: 800 14px/140% var(--font-family);
+    --text-span: 600 14px/145% var(--font-family);
+    --text: 400 16px/140% var(--font-family); /* default */
+    --text-sm: 400 14px/160% var(--font-family); /* paragraph */
 }
 
 body {
+    /* Define a fonte padrão do corpo da página */
+    font: var(--text);
     /* Define a cor de fundo e a cor do texto padrão do corpo da página */
     color: var(--text-color-primary);
     background-color: var(--bg-color);
+}
+
+a {
+    /* Remove o sublinhado padrão dos links */
+    text-decoration: none;
+    /* Define a cor dos links */
+    color: inherit;
+}
+
+a:hover {
+    /* Define a cor dos links ao passar o mouse sobre eles */
+    color: var(--brand-color-light);
+}
+
+h1, h2, h3 {
+    /* Define a fonte herdada para os títulos */
+    font: inherit;
 }
