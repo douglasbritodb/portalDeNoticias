@@ -1,0 +1,7 @@
+/* Global Styles */
+* {
+    /* Resetam as margens e paddings padrão dos elementos e define o box-sizing para border-box */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
