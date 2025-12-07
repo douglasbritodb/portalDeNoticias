@@ -1,0 +1,36 @@
+#primary {
+    /* Define o espaçamento interno do elemento */
+    padding-block: 20px;
+    
+    /* Seleciona todos os elementos div filhos diretos */
+    div {
+        /* Define um layout flexível para o elemento */
+        display: flex;
+        /* Alinha os itens ao centro verticalmente */
+        align-items: center;
+        /* Define o espaçamento entre os itens */
+        gap: 8px;
+    }
+
+    /* nesting css */
+    div:nth-child(2) {
+        /* Define o alinhamento horizontal automático do elemento */
+        margin-inline: auto;
+    }
+
+    div:nth-child(3) {
+        /* Alinha o elemento ao final do contêiner pai */
+        justify-self: end;
+    }
+}
+
+#secondary {
+    /* Define o espaçamento interno do elemento */
+    padding-block: 14px;
+    /* Define a borda superior e inferior do elemento */
+    border: solid 1px var(--stroke-color);
+    /* Remove as bordas laterais do elemento */
+    border-inline: none;
+    /* Justifica o conteúdo com espaço entre os itens */
+    justify-content: space-between;
+}

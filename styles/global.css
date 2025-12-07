@@ -54,3 +54,23 @@ h1, h2, h3 {
     /* Define a fonte herdada para os títulos */
     font: inherit;
 }
+
+.container {
+    /* Define a largura máxima do contêiner */
+    max-width: 1280px;
+    /* Define o espaçamento interno do contêiner */
+    padding-inline: 32px;
+    /* Centraliza o contêiner horizontalmente */
+    margin-inline: auto;
+}
+
+/* utility-first */
+.grid {
+    /* Define um layout de grade para o elemento */
+    display: grid;
+}
+
+.grid-flow-col {
+    /* Define o fluxo da grade para ser em colunas */
+    grid-auto-flow: column;
+}
