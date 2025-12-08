@@ -55,6 +55,11 @@ h1, h2, h3 {
     font: inherit;
 }
 
+img {
+    /* Garante que as imagens não excedam a largura do contêiner pai */
+    max-width: 100%;
+}
+
 .container {
     /* Define a largura máxima do contêiner */
     max-width: 1280px;
@@ -64,13 +69,7 @@ h1, h2, h3 {
     margin-inline: auto;
 }
 
-/* utility-first */
-.grid {
-    /* Define um layout de grade para o elemento */
-    display: grid;
-}
-
-.grid-flow-col {
-    /* Define o fluxo da grade para ser em colunas */
-    grid-auto-flow: column;
+main {
+    /* Define a margem superior do elemento main */
+    margin-top: 40px;
 }

@@ -1,0 +1,10 @@
+#featured {
+    img {
+        /* Define a altura do contêiner */
+        height: 100%;
+        /* Garante que a imagem preencha todo o contêiner */
+        object-fit: cover;
+        /* Define bordas arredondadas para a imagem */
+        border-radius: 4px;
+    }
+}
