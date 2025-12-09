@@ -4,7 +4,30 @@
         height: 100%;
         /* Garante que a imagem preencha todo o contêiner */
         object-fit: cover;
-        /* Define bordas arredondadas para a imagem */
-        border-radius: 4px;
+    }
+}
+
+/* Define o estilo para o contêiner de cartão */
+.card {
+    /* Define bordas arredondadas para a imagem */
+    border-radius: 4px;
+    /* Esconde qualquer conteúdo que ultrapasse os limites do contêiner */
+    overflow: hidden;
+    /* Define o posicionamento relativo para o contêiner */
+    position: relative;
+
+    /* Cria um efeito de sobreposição na imagem */
+    &::before {
+        /* Cria um pseudo-elemento antes do conteúdo do contêiner */
+        content: "";
+        /* Define o posicionamento absoluto do pseudo-elemento */
+        position: absolute;
+        /* Centraliza o pseudo-elemento dentro do contêiner */
+        inset: 0;
+        /* Centraliza o pseudo-elemento verticalmente */
+        top: 50%;
+        /* Aplica um gradiente de fundo ao pseudo-elemento */
+        /* background: linear-gradient(180deg, transparent 0%, #020617 100%); */
+        background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
     }
 }
