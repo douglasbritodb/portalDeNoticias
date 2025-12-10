@@ -41,6 +41,10 @@
         /* Define o espaçamento interno do figcaption */
         padding: 24px;
 
+        &:has(.text-lg) {
+            padding: 12px;
+        }
+
         /* Define o estilo para o título dentro do figcaption */
         h2 {
             /* Define o espaçamento superior do título */
