@@ -1,3 +1,4 @@
+/* estilos específicos para a seção de notícias em destaque */
 #featured {
     img {
         /* Define a altura do contêiner */
@@ -29,5 +30,21 @@
         /* Aplica um gradiente de fundo ao pseudo-elemento */
         /* background: linear-gradient(180deg, transparent 0%, #020617 100%); */
         background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
+    }
+
+    /* Define o estilo para a legenda do cartão */
+    figcaption {
+        /* Define o posicionamento absoluto do figcaption */
+        position: absolute;
+        /* Posiciona o figcaption na parte inferior do contêiner */
+        bottom: 0;
+        /* Define o espaçamento interno do figcaption */
+        padding: 24px;
+
+        /* Define o estilo para o título dentro do figcaption */
+        h2 {
+            /* Define o espaçamento superior do título */
+            margin-top: 8px;
+        }
     }
 }

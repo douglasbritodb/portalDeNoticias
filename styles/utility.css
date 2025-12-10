@@ -19,3 +19,23 @@
     /* Define o espaçamento entre os itens da grade */
     gap: 16px;
 }
+
+.text-2xl {
+    /* Define o tamanho da fonte */
+    font: var(--h1);
+}
+
+.text-xl {
+    /* Define o tamanho da fonte */
+    font: var(--h2);
+}
+
+.text-lg {
+    /* Define o tamanho da fonte */
+    font: var(--h3);
+}
+
+.text-sm {
+    /* Define o tamanho da fonte */
+    font: var(--text-sm);
+}
