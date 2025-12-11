@@ -1,3 +1,38 @@
+/* estilos gerais para as seções */
+section header {
+    /* Adiciona uma borda superior ao cabeçalho da seção */
+    border-top: 1px solid var(--stroke-color);
+    /* Adiciona espaçamento interno ao cabeçalho da seção */
+    padding-block: 12px 24px;
+    /* Define o estilo da fonte para o cabeçalho da seção */
+    font: var(--text-span);
+
+    /* Define o estilo para o link dentro do cabeçalho da seção */
+    a {
+        /* Alinha o link à direita */
+        justify-self: end;
+        /* Alinha os itens do link ao centro */
+        align-items: center;
+        /* Define o espaçamento entre os itens do link */
+        gap: 8px;
+        
+        /* Define o estilo para o span dentro do link */
+        span {
+            /* Define a imagem de fundo do span */
+            background-image: url(../assets/icons/ArrowRight.svg);
+            /* Define a largura do span */
+            width: 16px;
+            /* Define a altura do span */
+            height: 16px;
+        }
+        
+        &:hover span {
+            /* Altera a imagem de fundo do span ao passar o mouse */
+            background-image: url(../assets/icons/ArrowRightHover.svg);
+        }
+    }
+}
+
 /* estilos específicos para a seção de notícias em destaque */
 #featured {
     img {
@@ -6,49 +41,85 @@
         /* Garante que a imagem preencha todo o contêiner */
         object-fit: cover;
     }
-}
+    
+    /* Define o estilo para o contêiner de cartão */
+    .card {
+        /* Define bordas arredondadas para a imagem */
+        border-radius: 4px;
+        /* Esconde qualquer conteúdo que ultrapasse os limites do contêiner */
+        overflow: hidden;
+        /* Define o posicionamento relativo para o contêiner */
+        position: relative;
 
-/* Define o estilo para o contêiner de cartão */
-.card {
-    /* Define bordas arredondadas para a imagem */
-    border-radius: 4px;
-    /* Esconde qualquer conteúdo que ultrapasse os limites do contêiner */
-    overflow: hidden;
-    /* Define o posicionamento relativo para o contêiner */
-    position: relative;
-
-    /* Cria um efeito de sobreposição na imagem */
-    &::before {
-        /* Cria um pseudo-elemento antes do conteúdo do contêiner */
-        content: "";
-        /* Define o posicionamento absoluto do pseudo-elemento */
-        position: absolute;
-        /* Centraliza o pseudo-elemento dentro do contêiner */
-        inset: 0;
-        /* Centraliza o pseudo-elemento verticalmente */
-        top: 50%;
-        /* Aplica um gradiente de fundo ao pseudo-elemento */
-        /* background: linear-gradient(180deg, transparent 0%, #020617 100%); */
-        background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
-    }
-
-    /* Define o estilo para a legenda do cartão */
-    figcaption {
-        /* Define o posicionamento absoluto do figcaption */
-        position: absolute;
-        /* Posiciona o figcaption na parte inferior do contêiner */
-        bottom: 0;
-        /* Define o espaçamento interno do figcaption */
-        padding: 24px;
-
-        &:has(.text-lg) {
-            padding: 12px;
+        /* Cria um efeito de sobreposição na imagem */
+        &::before {
+            /* Cria um pseudo-elemento antes do conteúdo do contêiner */
+            content: "";
+            /* Define o posicionamento absoluto do pseudo-elemento */
+            position: absolute;
+            /* Centraliza o pseudo-elemento dentro do contêiner */
+            inset: 0;
+            /* Centraliza o pseudo-elemento verticalmente */
+            top: 50%;
+            /* Aplica um gradiente de fundo ao pseudo-elemento */
+            /* background: linear-gradient(180deg, transparent 0%, #020617 100%); */
+            background: linear-gradient(180deg, rgba(2, 6, 23, 0) 0%, #020617 100%);
         }
 
-        /* Define o estilo para o título dentro do figcaption */
-        h2 {
-            /* Define o espaçamento superior do título */
+        /* Define o estilo para a legenda do cartão */
+        figcaption {
+            /* Define o posicionamento absoluto do figcaption */
+            position: absolute;
+            /* Posiciona o figcaption na parte inferior do contêiner */
+            bottom: 0;
+            /* Define o espaçamento interno do figcaption */
+            padding: 24px;
+            
+            &:has(.text-lg) {
+                padding: 12px;
+            }
+            
+            /* Define o estilo para o título dentro do figcaption */
+            h2 {
+                /* Define o espaçamento superior do título */
+                margin-top: 8px;
+            }
+        }
+    }
+}
+
+/* estilos específicos para a seção de notícias da semana */
+#weekly {
+    /* Define o estilo para o primeiro nivel de div */
+    &>div {
+        /* Define o número de colunas e a largura de cada coluna */
+        grid-template-columns: repeat(4, 292px);
+    }
+
+    img {
+        /* Define a altura das imagens */
+        height: 160px;
+    }
+
+    figure {
+        /* Define o posicionamento relativo para o figure */
+        position: relative;
+
+        /* Define o estilo para a tag de conteúdo dentro do figure */
+        .content-tag {
+            /* Define o posicionamento absoluto da tag */
+            position: absolute;
+            /* Posiciona a tag no canto superior esquerdo */
+            top: 8px;
+            /* Posiciona a tag à esquerda */
+            left: 8px;
+        }
+
+        p {
+            /* Define o espaçamento superior do parágrafo */
             margin-top: 8px;
+            /* Define o peso da fonte do parágrafo */
+            font-weight: 800;
         }
     }
 }
