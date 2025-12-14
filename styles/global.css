@@ -22,12 +22,14 @@
 
     /*Fontes */
     --font-family: 'Archivo', sans-serif;
+    --font-family-black: 'Archivo Black', sans-serif;
     --h1: 800 24px/135% var(--font-family);
     --h2: 800 16px/140% var(--font-family);
     --h3: 800 14px/140% var(--font-family);
     --text-span: 600 14px/145% var(--font-family);
     --text: 400 16px/140% var(--font-family); /* default */
     --text-sm: 400 14px/160% var(--font-family); /* paragraph */
+    --text-df: 400 14px/140% var(--font-family-black);
 }
 
 body {
@@ -70,10 +72,21 @@ img {
 }
 
 main {
-    /* Define a margem superior do elemento main */
-    margin-top: 40px;
-    /* Define o espaçamento entre as linhas do grid */
-    gap: 80px;
+    /* Define a margem superior e inferior do elemento main */
+    margin-block: 40px;
+    /* Define o espaçamento entre as linhas da grade */
+    row-gap: 80px;
+    /* Define o espaçamento entre as colunas da grade */
+    column-gap: 32px;
+
+    /* Define o número de colunas na grade */
+    grid-template-columns: 2fr 1.4fr;
+
+    /* Define as áreas do grid para o layout principal */
+    grid-template-areas:
+    "featured featured"
+    "weekly weekly"
+    "ai aside";
 }
 
 .content-tag {

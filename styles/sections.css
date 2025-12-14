@@ -35,6 +35,10 @@ section header {
 
 /* estilos específicos para a seção de notícias em destaque */
 #featured {
+    /* Define a área do grid para a seção em destaque */
+    grid-area: featured;
+
+    /* Define o estilo para as imagens dentro da seção em destaque */
     img {
         /* Define a altura do contêiner */
         height: 100%;
@@ -90,6 +94,8 @@ section header {
 
 /* estilos específicos para a seção de notícias da semana */
 #weekly {
+    /* Define a área do grid para a seção weekly */
+    grid-area: weekly;
     /* Define o estilo para o primeiro nivel de div */
     &>div {
         /* Define o número de colunas e a largura de cada coluna */
@@ -121,5 +127,53 @@ section header {
             /* Define o peso da fonte do parágrafo */
             font-weight: 800;
         }
+    }
+}
+
+/* estilos específicos para a seção de notícias sobre IA */
+#ai {
+    /* Define a área do grid para a seção AI */
+    grid-area: ai;
+    /* Define o estilo para as imagens dentro da seção AI */
+    img {
+        /* Define a largura das imagens */
+        width: 176px;
+        /* Define a proporção da imagem */
+        aspect-ratio: 1/1;
+        /* Garante que a imagem preencha todo o contêiner */
+        object-fit: cover;
+    }
+
+    /* Define o estilo para o título dentro da seção AI */
+    h3 {
+        /* Define o espaçamento superior e inferior do título */
+        margin-block: 8px 4px;
+    }
+}
+
+/* estilos específicos para a seção aside */
+aside {
+    /* Define a área do grid para o aside */
+    grid-area: aside;
+}
+
+/* estilos específicos para a seção de notícias adicionais */
+#more {
+    /* Define o espaçamento superior da seção */
+    margin-top: 32px;
+
+    h3 {
+        /* Define o espaçamento superior do título */
+        margin-top: 8px;
+    }
+
+    /* Define o estilo para as imagens dentro da seção more */
+    img {
+        /* Define a largura das imagens */
+        width: 72px;
+        /* Define a proporção da imagem */
+        aspect-ratio: 1/1;
+        /* Garante que a imagem preencha todo o contêiner */
+        object-fit: cover;
     }
 }

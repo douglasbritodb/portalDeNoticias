@@ -21,25 +21,31 @@
 }
 
 .gap-32 {
+    /* Define o espaçamento entre os itens da grade */
     gap: 32px;
 }
 
 .text-2xl {
-    /* Define o tamanho da fonte */
+    /* Define o tamanho da fonte h1 */
     font: var(--h1);
 }
 
 .text-xl {
-    /* Define o tamanho da fonte */
+    /* Define o tamanho da fonte h2 */
     font: var(--h2);
 }
 
 .text-lg {
-    /* Define o tamanho da fonte */
+    /* Define o tamanho da fonte h3 */
     font: var(--h3);
 }
 
 .text-sm {
-    /* Define o tamanho da fonte */
+    /* Define o tamanho da fonte pequena */
     font: var(--text-sm);
+}
+
+.text-df {
+    /* Define o tamanho da fonte padrao */
+    font: var(--text-df);
 }
